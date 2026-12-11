@@ -1,7 +1,7 @@
 # Printed lattices: networks of elastoplastic ligaments
 
 `material_models/networks/printed_lattice_ligament_network/` is the first model of the printed-materials
-class (Track A of `material_models/printed_materials/PLAN.md`). It takes a printed lattice from a cell type and its
+class (Track A of `material_models/classes/printed_materials/PLAN.md`). It takes a printed lattice from a cell type and its
 distribution functions, or from the centerlines of an STL file, makes it a network of elastoplastic ligaments, loads
 it in tension or compression with failure and load redistribution, heats it through a thermal network on the same
 stations, and shows the deformed and damaged state on the actual 3D geometry. The source paper is R. Harb,
@@ -99,4 +99,4 @@ magnified. The march's `KeptMarch` now lives in `ligament_network/kept_states.py
 (the study `failure_sequence`'s settings and brittle rule, assumed constants, on 3 x 3 x 3 Kelvin cells) was removed from the
 repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie of a
 Kelvin lattice in tension is
-[`kelvin_lattice_tension.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/visualization/animations/networks/printed_lattice_ligament_network/kelvin_lattice_tension.mp4).
+[`kelvin_lattice_tension.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/23355ab95e8d9bd4bab82789ab493d5ee372d0bd/media/visualization/animations/networks/printed_lattice_ligament_network/kelvin_lattice_tension.mp4).

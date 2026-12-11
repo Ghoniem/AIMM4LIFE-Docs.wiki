@@ -1,7 +1,7 @@
 # Porous materials: foams from the edges of a polycrystal
 
 `material_models/networks/grain_edge_foam_ligament_network/` is the first model of the porous-materials class
-(`material_models/porous_materials/PLAN.md`, pulled forward from phase 7 by the author's decision of 2026-10-24). It
+(`material_models/classes/porous_materials/PLAN.md`, pulled forward from phase 7 by the author's decision of 2026-10-24). It
 makes an open-cell foam from the triple lines of a grain structure (the struts) and its quadruple points (the nodes),
 and loads the foam as a network of elastoplastic ligaments with failure. A foam made by a thermal process (grains
 grown, or a boundary network relaxed by surface tension) is a porous material; lattices made by design (CAD and 3D
@@ -58,5 +58,5 @@ as gaps, turning) and the scene export `deformed_solid`, the printed lattice's (
 `lattice_scene_export.py`): its solid moved and torn by every state, in millimeters (Version 1.7.6).
 The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones
 made the original way); the model's movie is
-[`animation_foam_compression.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/visualization/animations/networks/grain_edge_foam_ligament_network/animation_foam_compression.mp4),
+[`animation_foam_compression.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/23355ab95e8d9bd4bab82789ab493d5ee372d0bd/media/visualization/animations/networks/grain_edge_foam_ligament_network/animation_foam_compression.mp4),
 the same run of the preset `reference` drawn by the model's own animation `deformation` through `make_animation`.

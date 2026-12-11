@@ -237,7 +237,7 @@ the labels on both sides and, with volumes, as an Int32 grid of every state; in 
 sites or grid cells (`metersPerUnit` 1, nominal). The display is the MP4's: every grain in the fixed color of its label
 (`volume_pictures.grain_colors`; `label_colors` gives the same numbers as before), the final tier drawing the voxels
 with the far octant cut away and the boundary cells darkened, the isometric view turning. The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is 
-[`grain_growth_3d_cutaway.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/visualization/animations/continua/polycrystal_stochastic_lattice_dynamics/grain_growth_3d_cutaway.mp4).
+[`grain_growth_3d_cutaway.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/23355ab95e8d9bd4bab82789ab493d5ee372d0bd/media/visualization/animations/continua/polycrystal_stochastic_lattice_dynamics/grain_growth_3d_cutaway.mp4).
 
 ## Couplings (planned)
 
@@ -253,7 +253,7 @@ grain-growth report shows four, Section 6.8.
 
 ## Read more
 
-- `material_models/polycrystal_grain_dynamics/README.md`, the class `PLAN.md`, and each model's `README.md`, `APPLICATION.md` and `PLAN.md`
+- `material_models/classes/polycrystal_grain_dynamics/README.md`, the class `PLAN.md`, and each model's `README.md`, `APPLICATION.md` and `PLAN.md`
 - The plan: `docs/development_plans/grain_growth_and_recrystallization/grain_growth_and_recrystallization_plan.pdf`
 - [Event-driven march](Event-Driven-March); [Stochastic simulation](Stochastic-Simulation); [Geometry](Geometry)
 
@@ -263,4 +263,4 @@ The vertex model's kept networks are exported as scene stages (the scene export 
 the march's, its junctions its kept number of sides, checked at every state), cut into its pieces in the periodic cell,
 and the boundaries clipped to the cell; benchmark units; the grains colored by number of sides as the model's pictures,
 extruded by a display thickness in the render only. The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is 
-[`grain_growth_2d_vertex_reference.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/visualization/animations/networks/polycrystal_boundary_network_vertex_dynamics/grain_growth_2d_vertex_reference.mp4).
+[`grain_growth_2d_vertex_reference.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/23355ab95e8d9bd4bab82789ab493d5ee372d0bd/media/visualization/animations/networks/polycrystal_boundary_network_vertex_dynamics/grain_growth_2d_vertex_reference.mp4).
