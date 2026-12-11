@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/4eb017348b9a94cdd4a8da9103aa050d66a201bd/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/087fa662c276ee3bf18c1ca17c94c3c835499bea/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## A document
 
@@ -326,7 +326,18 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/4eb017348b9a94cdd4a8da9103aa050d66a201bd/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/087fa662c276ee3bf18c1ca17c94c3c835499bea/media/docs/wiki/images/gui_window.png)
+
+Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
+the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
+nodes), a menu bar from which every command is reached, the ribbon's tabs (Home, Definitions, Geometry, Materials,
+Physics, Multiphysics, Multiscale, Mesh, Simulation, Results, Assistant), a command search (Ctrl+K) and a status bar.
+*Run* is *Compute*, the *Studies* button is *Material Models*, *Data* is *Materials* and *Ask AIMMS* is *Ask
+AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. The menu *Material Models* lists the
+models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
+and tabs are data of the model server (`describe_gui_shell`).
+
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/087fa662c276ee3bf18c1ca17c94c3c835499bea/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since version 1.0.40 the window takes **voice commands**: *🎤 Command* in the ribbon's AI group, or Ctrl+Shift+Space
 (⌘+Shift+Space on macOS), listens; the words are transcribed on this machine (as *Speak*'s) and done: "check", "run",
