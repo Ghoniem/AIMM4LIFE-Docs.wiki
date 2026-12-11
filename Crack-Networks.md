@@ -121,7 +121,7 @@ Measured on the disk growth (27 steps): before the work, 40 % of the time went t
 A march run with `OUTPUT.animation_states` can be exported as a scene stage for the rendered animations (visualization plan, stage V1; Version 1.7.1): the model's scene adapter is `postprocessing/scene_export.py`, declared in `physics.yaml` as the scene export `crack_network`.
 
 ```python
-from model_builder.results.scene_exports import make_scene_export
+from aimms.results.scene_exports import make_scene_export
 made = make_scene_export(run_directory, project_directory, "networks/brittle_fracture")
 print(made["stage"])          # <project>/results/<UTC>_<commit>_<name>_scene/scene/scene.usda
 ```
@@ -160,7 +160,7 @@ level sets), the display layer's crack faces as lines on the upper face and the 
 thickness; `render_caption` writes the factors (20 and 50), the floor (1 µm) and the overshoot. The reference march's
 rendered movie (30 s at 30 fps, 512 samples, 8.3 min; Version 1.7.3) was removed from the repository
 (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is
-[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/1cd1831dfac01f9c4f659adf5002f7f7909ee6c6/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
+[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
 and draw the faces beyond the disk.
 
 ### Run it

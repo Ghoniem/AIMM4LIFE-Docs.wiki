@@ -176,7 +176,7 @@ equation) and a basis (measured, reviewed, calibrated, computed, tabulated, deri
 of the materials (55 values, 33 gaps) and 54 law parameters (38 values, 16 gaps). The gaps (flow curves at several
 rates, creep rates, the alloys' elastic constants, aging, zinc's `c_sat`, the film parameters, the corrosion rate per
 environment) are entered as gaps and listed by the tool `list_gaps`; nothing is invented. Five tools and an MCP server
-(`python -m material_models.database.biodegradable_metals.mcp_server`) serve it.
+(`python -m aimms.materials.data.biodegradable_metals.mcp_server`) serve it.
 
 ## The stent geometry generator (step 1)
 
@@ -184,7 +184,7 @@ environment) are entered as gaps and listed by the tool `list_gaps`; nothing is 
 Overleaf commit, with what the plan adds:
 
 ```python
-from geometry.generators import stent as st
+from aimms.geometry.generators import stent as st
 s = st.ring_and_link(radius=1.5, n_rings=8, n_crowns=9, waveform="u_bend", connection="peak_to_valley", link_every=3)
 print(st.classify(s)["design_map_path"])          # sequential rings / open cell / periodic peak-to-valley
 segmented = st.segment_stent(s, section="rectangle")
@@ -230,7 +230,7 @@ out = d.create_output(cfg); result = d.run(cfg, out); out.finish(d.gather(cfg, r
   closed cell reaches D = 4.51 mm at 0.225 MPa; the helical band its limit at 0.078 MPa; the diamond lattice D = 4.50 mm
   at 1.83 MPa. The crowns' peak plastic strain is not converged under refinement (25 % between the finest meshes against
   the 5 % criterion): the plastic strains are lower bounds. Hoop strains and limit pressures converge.
-- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/1cd1831dfac01f9c4f659adf5002f7f7909ee6c6/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
+- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
 
 ## The fiber laws (step 3)
 
@@ -342,7 +342,7 @@ study `studies/stent_solid_gallery.py` builds 20 designs of the generator as sol
 STEP (mm) and draws it off screen. Geometry only; the crimped state is the same rings on a smaller cylinder with
 equal ring centerline length, not a computed deformation.
 
-![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1cd1831dfac01f9c4f659adf5002f7f7909ee6c6/media/docs/wiki/images/stent_gallery_contact_sheet.png)
+![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/a15540833bbed9e14b888c7c85c9ce16a3e1caf4/media/docs/wiki/images/stent_gallery_contact_sheet.png)
 
 - **Run**: `PYTHONPATH=. python -m material_models.networks.zinc_stent_network.studies.stent_solid_gallery`
   (about 36 minutes; `--designs <names>` builds some). It writes
