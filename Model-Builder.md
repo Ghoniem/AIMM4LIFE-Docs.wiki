@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/c4caac13e2edb21fbe182d21d4870cdd7eb5d3c3/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/4819165485b7e7454d3dd68f520ad7d3d679e54c/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## A document
 
@@ -326,7 +326,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c4caac13e2edb21fbe182d21d4870cdd7eb5d3c3/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/4819165485b7e7454d3dd68f520ad7d3d679e54c/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -337,11 +337,11 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c4caac13e2edb21fbe182d21d4870cdd7eb5d3c3/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/4819165485b7e7454d3dd68f520ad7d3d679e54c/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
-window** is docked, floating or full screen (`F11`). The **Geometry menu** holds every feature of the geometry module:
+window** is docked, floating or full screen (`F11`), or in a window of its own for a second monitor (since 2.0.90: the same canvas moves there and back, with its camera and selection). The **Geometry menu** holds every feature of the geometry module:
 each opens its dialog, every dimension chosen from the parametric design table's rows, with *Preview* and *Build All*
 (`F8`); the design table opens as a sheet; COMSOL's mouse map is the default. **From a Hand Sketch** reads a picture (a
 file, the clipboard, the camera or the dialog's drawing pad) through the AI interface into a proposed part: a
