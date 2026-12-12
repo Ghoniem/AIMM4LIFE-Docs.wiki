@@ -160,7 +160,7 @@ level sets), the display layer's crack faces as lines on the upper face and the 
 thickness; `render_caption` writes the factors (20 and 50), the floor (1 µm) and the overshoot. The reference march's
 rendered movie (30 s at 30 fps, 512 samples, 8.3 min; Version 1.7.3) was removed from the repository
 (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is
-[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/d990abf809860dbeef334fffdbdbbdab7146bdea/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
+[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8a7982abd9677b8c05e64b73bd9a89c565241a91/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
 and draw the faces beyond the disk.
 
 ### Run it
@@ -205,5 +205,5 @@ recorded. Without the setting (None, the default) nothing changes. See Version 2
 ## Read more
 
 - `brittle_fracture/APPLICATION.md`, `README.md` and `PLAN.md`; `ductile_fracture/PLAN.md`; `vocabulary/README.md`
-- `docs/development_plans/crack networks/CRACK_NETWORK_PLAN.md`, the ENNDS plan of application D
+- `docs/development_plans/crack_networks/CRACK_NETWORK_PLAN.md`, the ENNDS plan of application D
 - [Event-driven march](Event-Driven-March); [Boundary elements](Boundary-Elements); [Mechanical properties](Mechanical-Properties) (where the other ENNDS mechanics applications went)
