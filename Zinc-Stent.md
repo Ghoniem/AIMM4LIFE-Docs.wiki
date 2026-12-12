@@ -52,7 +52,7 @@ Revision 2 below is built and stays the base.
 
 ZanoMed's seven requirements are gates fixed before any run (`tab:pediatric-gates`; data in
 `material_models/networks/zinc_stent_network/requirements/`, code in
-`ai_interface/validation_gates/pediatric_scaffold_requirements.py`): a gate with no record, a gap among its inputs or an
+`material_models/networks/zinc_stent_network/model/pediatric_scaffold_requirements.py`): a gate with no record, a gap among its inputs or an
 unresolved criterion is "cannot certify" (`eq:pediatric-certify-rule`), so all seven are "cannot certify" until the later
 steps run. Every requirement is traced to a step and a benchmark by a test that reads the plan's tables. The register of
 ZanoMed's inputs (P01 to P27: 7 supplied, 13 awaited, 2 held out, 5 open) names what each gate rests on; the partner's data
@@ -230,7 +230,7 @@ out = d.create_output(cfg); result = d.run(cfg, out); out.finish(d.gather(cfg, r
   closed cell reaches D = 4.51 mm at 0.225 MPa; the helical band its limit at 0.078 MPa; the diamond lattice D = 4.50 mm
   at 1.83 MPa. The crowns' peak plastic strain is not converged under refinement (25 % between the finest meshes against
   the 5 % criterion): the plastic strains are lower bounds. Hoop strains and limit pressures converge.
-- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/e52effdd54d64908a3bc42d1f2cf470419418968/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
+- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/69eef0490db71bff4f7bfc19c46906b32f8bc285/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
 
 ## The fiber laws (step 3)
 
@@ -342,7 +342,7 @@ study `studies/stent_solid_gallery.py` builds 20 designs of the generator as sol
 STEP (mm) and draws it off screen. Geometry only; the crimped state is the same rings on a smaller cylinder with
 equal ring centerline length, not a computed deformation.
 
-![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/e52effdd54d64908a3bc42d1f2cf470419418968/media/docs/wiki/images/stent_gallery_contact_sheet.png)
+![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/69eef0490db71bff4f7bfc19c46906b32f8bc285/media/docs/wiki/images/stent_gallery_contact_sheet.png)
 
 - **Run**: `PYTHONPATH=. python -m material_models.networks.zinc_stent_network.studies.stent_solid_gallery`
   (about 36 minutes; `--designs <names>` builds some). It writes
