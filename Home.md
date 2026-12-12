@@ -2,7 +2,7 @@
 
 # AIMM4LIFE: AI-assisted Material Models for product LIFE prediction
 
-> **[▶ Watch AIMM4LIFE™ simulation animations](https://drive.google.com/drive/folders/1mHDQFAgjwGWFyT_T2TgZ0xOwhiPWDtEq?usp=drive_link)** · Google Drive
+> **[▶ Watch AIMM4LIFE™ simulation animations](https://drive.google.com/drive/folders/1mHDQFAgjwGWFyT_T2TgZ0xOwhiPWDtEq?usp=drive_link)** &emsp; <a href="https://drive.google.com/file/d/12RywmrYZhEqfu0iaFx_rjXsUj_9x-2yb/view?usp=drive_link" title="Manual"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4da.png" width="48" height="48" align="middle" alt=""> <strong>Manual</strong></a>
 
 **AIMM4LIFE™ helps engineers predict how a material changes in service and what those changes mean for the life of a component.** Two parts made from the same alloy can have different service lives. The way each was processed, the temperatures it reached, and the loads and environments it experienced all leave a record in its microstructure. AIMM4LIFE uses that evolving internal structure to predict how the material will respond to the next load, thermal cycle, or period of exposure.
 
