@@ -2,11 +2,11 @@
 
 # AIMM4LIFE: AI-assisted Material Models for product LIFE prediction
 
-> **[▶ Watch AIMM4LIFE™ simulation animations](https://drive.google.com/drive/folders/1mHDQFAgjwGWFyT_T2TgZ0xOwhiPWDtEq?usp=drive_link)** &emsp; <a href="https://drive.google.com/file/d/12RywmrYZhEqfu0iaFx_rjXsUj_9x-2yb/view?usp=drive_link" title="Manual"><img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4da.png" width="48" height="48" align="middle" alt=""> <strong>Manual</strong></a>
+> **[▶ Watch AIMM4LIFE™ simulation animations](https://drive.google.com/drive/folders/1mHDQFAgjwGWFyT_T2TgZ0xOwhiPWDtEq?usp=drive_link)** · Google Drive
 
 **AIMM4LIFE™ helps engineers predict how a material changes in service and what those changes mean for the life of a component.** Two parts made from the same alloy can have different service lives. The way each was processed, the temperatures it reached, and the loads and environments it experienced all leave a record in its microstructure. AIMM4LIFE uses that evolving internal structure to predict how the material will respond to the next load, thermal cycle, or period of exposure.
 
-![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d4164421dec7e056fb4a5a3c6d60c9270de3be7e/media/docs/wiki/images/aimm4life-graph-to-life.svg)
+![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/5bcd2e577ac34331667be6b7f4493095b5924ef0/media/docs/wiki/images/aimm4life-graph-to-life.svg)
 
 Developed by Digital Materials Solutions, Inc., AIMM4LIFE (AIMMS in the code) brings together **three M’s — Microstructure, Multiphysics, and Multiscale**.
 
@@ -34,7 +34,7 @@ In a diffusion model, an atom moves from one location to another. In a cluster m
 
 Users can start with a plain-language request through the [AI interface](AI-Interface), build a [model document](Model-Builder), or work directly in Python or the graphical interface. The AI helps select and run models. The physics calculations and documented materials data supply the numerical results. For supported workflows, a model card records the results, their sources, and the checks performed before delivery.
 
-**Current version:** 2.0.100
+**Current version:** 2.0.101
 
 AIMMS was created from the materials part of ENNDS, frozen at tag `aimms-freeze` (commit `eaae7e1e`, ENNDS v9.10.0, engine 4.0.0). The non-materials fields of ENNDS (epidemiology, chemical reactions, genealogy, financial markets) stayed in ENNDS. The specification is the development plan, `docs/AIMMS_Architecture/AIMMS_Development_Plan.pdf`.
 

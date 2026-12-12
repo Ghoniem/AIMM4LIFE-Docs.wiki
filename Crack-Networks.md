@@ -160,7 +160,7 @@ level sets), the display layer's crack faces as lines on the upper face and the 
 thickness; `render_caption` writes the factors (20 and 50), the floor (1 µm) and the overshoot. The reference march's
 rendered movie (30 s at 30 fps, 512 samples, 8.3 min; Version 1.7.3) was removed from the repository
 (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is
-[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/d4164421dec7e056fb4a5a3c6d60c9270de3be7e/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
+[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/5bcd2e577ac34331667be6b7f4493095b5924ef0/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
 and draw the faces beyond the disk.
 
 ### Run it
