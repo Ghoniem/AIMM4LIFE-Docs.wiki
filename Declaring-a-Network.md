@@ -16,7 +16,7 @@ The theory is on [The state-transition network](The-State-Transition-Network) an
 | `AuxiliaryVariable` | an unknown that is not a population (see [Auxiliary variables](Auxiliary-Variables)) |
 | `GraphStateNetwork` | holds all of the above and checks them |
 
-All are imported from `aimms.engine` (or from `graph_state_dynamics`, its shim).
+All are imported from `aimms.engine` (`graph_state_dynamics`, its name in ENNDS, has no shim in AIMMS since 2.0.96).
 
 ## The order of a declaration
 
