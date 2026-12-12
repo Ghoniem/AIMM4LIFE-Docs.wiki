@@ -369,7 +369,7 @@ with a corner inside it, where a section of finite width would fold. One finding
 every fourth point is refused because the sweep's auxiliary spine and its acceptance share the tolerance 1e-9 with
 no margin (measured 1.02e-9 to 1.17e-9).
 
-![Expanded and crimped](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/0b8562813baed8621f9d50f20ee6a771baa927c8/media/docs/wiki/images/stent_gallery_hero.png)
+![Expanded and crimped](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d48dc8158e761c221166edeed21fd5f181eb8323/media/docs/wiki/images/stent_gallery_hero.png)
 
 ### The parametric design table (`parametric_design_table.py`, release 1.4.9)
 

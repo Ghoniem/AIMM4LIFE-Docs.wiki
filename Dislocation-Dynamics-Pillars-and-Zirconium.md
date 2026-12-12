@@ -18,11 +18,11 @@ No pillar or zirconium number on this page is a validated material property, and
 has been compared with either paper it follows. Each result is one seed unless stated.
 
 **Sources.** `simulations/PILLAR_STANDARD.md` and `simulations/README.md` of the model; the reports
-[`zirconium_cells_and_pillars.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/0b8562813baed8621f9d50f20ee6a771baa927c8/media/docs/Papers/crystal_plasticity_dislocation_dynamics/zirconium_cells_and_pillars.pdf)
+[`zirconium_cells_and_pillars.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/d48dc8158e761c221166edeed21fd5f181eb8323/media/docs/Papers/crystal_plasticity_dislocation_dynamics/zirconium_cells_and_pillars.pdf)
 and
-[`zirconium_screw_cell_flow_stress.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/0b8562813baed8621f9d50f20ee6a771baa927c8/media/docs/Papers/crystal_plasticity_dislocation_dynamics/zirconium_screw_cell_flow_stress.pdf)
+[`zirconium_screw_cell_flow_stress.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/d48dc8158e761c221166edeed21fd5f181eb8323/media/docs/Papers/crystal_plasticity_dislocation_dynamics/zirconium_screw_cell_flow_stress.pdf)
 with their tables (`zirconium_cell_pillar_tables.tex`, `zirconium_screw_cell_tables.tex`), and
-[`basic_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/0b8562813baed8621f9d50f20ee6a771baa927c8/media/docs/Papers/crystal_plasticity_dislocation_dynamics/basic_plan_completion.pdf)
+[`basic_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/d48dc8158e761c221166edeed21fd5f181eb8323/media/docs/Papers/crystal_plasticity_dislocation_dynamics/basic_plan_completion.pdf)
 (subcycling and eigenstrain coupling); `APPLICATION.md`; the study scripts in `studies/`; the tests in
 `validation/tests/microstructure/discrete_DD/`.
 
