@@ -6,7 +6,7 @@
 
 **AIMM4LIFE™ helps engineers predict how a material changes in service and what those changes mean for the life of a component.** Two parts made from the same alloy can have different service lives. The way each was processed, the temperatures it reached, and the loads and environments it experienced all leave a record in its microstructure. AIMM4LIFE uses that evolving internal structure to predict how the material will respond to the next load, thermal cycle, or period of exposure.
 
-![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/cfac292468a0ba76950c471289f8e27c4444f359/media/docs/wiki/images/aimm4life-graph-to-life.svg)
+![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/0d6c092c307afd6fd82e09cf2533ec441f2e2765/media/docs/wiki/images/aimm4life-graph-to-life.svg)
 
 Developed by Digital Materials Solutions, Inc., AIMM4LIFE (AIMMS in the code) brings together **three M’s — Microstructure, Multiphysics, and Multiscale**.
 
@@ -34,7 +34,7 @@ In a diffusion model, an atom moves from one location to another. In a cluster m
 
 Users can start with a plain-language request through the [AI interface](AI-Interface), build a [model document](Model-Builder), or work directly in Python or the graphical interface. The AI helps select and run models. The physics calculations and documented materials data supply the numerical results. For supported workflows, a model card records the results, their sources, and the checks performed before delivery.
 
-**Current version:** 2.0.102
+**Current version:** 2.0.104
 
 AIMMS was created from the materials part of ENNDS, frozen at tag `aimms-freeze` (commit `eaae7e1e`, ENNDS v9.10.0, engine 4.0.0). The non-materials fields of ENNDS (epidemiology, chemical reactions, genealogy, financial markets) stayed in ENNDS. The specification is the development plan, `docs/AIMMS_Architecture/AIMMS_Development_Plan.pdf`.
 

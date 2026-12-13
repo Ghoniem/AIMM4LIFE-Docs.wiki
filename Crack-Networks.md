@@ -11,7 +11,7 @@ The fracture class: cracks and, in the plan, voids, as networks that grow, join 
 
 ## Compressed-disk fragmentation study
 
-The opt-in `fragmentation/crack_network` study includes seeded flaw populations, exact face reconstruction and stick-percolation statistics. Since 2.0.80 an ensemble of realizations runs from a design file (paused with `--pause`, restarted by the same command, a movie of each run with `--movies`), with power-law statistics of the fragments; the march can use a piecewise-linear dislocation density, cut closed loops out as holes (islands) and fit the tip on four computed points (B-FR13 met at 16 elements a crack). The four-flaw regression records a topology mismatch after the second growth increment. [Fragmentation theory and benchmark](Theory-Crack-Networks#fragmentation-of-a-compressed-disk)
+The opt-in `fragmentation/crack_network` study includes seeded flaw populations, exact face reconstruction and stick-percolation statistics. Since 2.0.80 an ensemble of realizations runs from a design file (paused with `--pause`, restarted by the same command, a movie of each run with `--movies`), with power-law statistics of the fragments; the march can use a piecewise-linear dislocation density, cut closed loops out as holes (islands) and fit the tip on four computed points (B-FR13 met at 16 elements a crack). Since 2.0.104 the quench can be driven at a fixed severity (`LOADING["program"] = "fixed_severity"`: the load is set once, to a multiple of the realization's own onset, and held until every crack has arrested), and `studies/few_fragments.py` reads the measures of a few fragments from a run's records (the resolved fragments and their shares, the rim-spanning angle of the crack graph). The four-flaw regression records a topology mismatch after the second growth increment. [Fragmentation theory and benchmark](Theory-Crack-Networks#fragmentation-of-a-compressed-disk)
 
 ## The vocabulary
 
@@ -160,7 +160,7 @@ level sets), the display layer's crack faces as lines on the upper face and the 
 thickness; `render_caption` writes the factors (20 and 50), the floor (1 µm) and the overshoot. The reference march's
 rendered movie (30 s at 30 fps, 512 samples, 8.3 min; Version 1.7.3) was removed from the repository
 (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is
-[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/cfac292468a0ba76950c471289f8e27c4444f359/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
+[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/0d6c092c307afd6fd82e09cf2533ec441f2e2765/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
 and draw the faces beyond the disk.
 
 ### Run it
