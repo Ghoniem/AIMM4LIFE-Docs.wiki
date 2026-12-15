@@ -14,7 +14,43 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Line studies in a document
+
+Use a `line` component in version 3 or a `depth_profile` in version 2. Use a
+time-dependent step for the four marches and a stationary step for a depth tally.
+The following version 2 physics node starts with a uniform temperature. Give
+`wall` a density, thermal conductivity and specific heat.
+
+```yaml
+id: column
+model: interface:heat_transport/layered_columns
+material: wall
+options:
+  INPUT:
+    temperature: 350 K
+    wall_temperature: 350 K
+    thickness: 0.001 m
+    cells: 16
+    time_step: 0.001 s
+    steps: 5
+    output_stride: 2
+    recession_rate: 0.00001 m/s
+```
+
+The last saved profile is at 0.005 s. The surface has receded 50 nm.
+For a cylindrical wall add `geometry: cylindrical` and a positive `inner_radius` in metres.
+
+| Interface | Inputs under `INPUT` |
+| --- | --- |
+| `microstructure_evolution/sharp_interface` | Give `phases` from oxide to substrate with names, oxygen ratios, diffusivities and the interface limits. Set `surface_total`, `depth`, `cells`, `seed_thickness`, `maximum_step` and `times`. |
+| `mass_transport/multicomponent_diffusion` | Give the independent fractions in `bulk`, `molar_volume`, `cells`, `first_step`, `times` and `exposures`. Each exposure has a duration, parent diffusion matrix and surface composition. The last component is dependent. |
+| `kinetics/scale_growth` | Give `temperature`, `times`, `maximum_step` and `law` with cubic and two linear Arrhenius records, transition gains and oxide conversion factors. A heat flux requires oxide conductivity. |
+| `radiation_transport/charged_particle_transport` | Assign the density in kg/m³. Give incident `energy` in MeV, `angle` in degrees, `thickness` in metres, `histories`, `seed`, `bins` and `medium`. The kernel uses excitation and threshold energies in MeV, scattering length in g/cm² and removal rate in inverse cm. |
+
+The runnable cases in `validation/tests/physics/test_document_lines.py` give the full
+nested records. Observation times are in seconds, in increasing order.
 
 ## Network studies in a document
 
@@ -494,7 +530,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -505,7 +541,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
