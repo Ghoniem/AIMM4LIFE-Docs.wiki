@@ -14,7 +14,42 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/ccc4cfd44458f6f20408eb9a126b5f43daecc8c1/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Network studies in a document
+
+Use a stationary study with a `graph` component in version 3 or a `network` in version 2.
+A block takes these five design table lengths in millimetres. The channel runs use a
+Kelvin block with cell walls. The default flow direction is from the low to the high
+x face. This example gives the physics node in version 2.
+
+```yaml
+id: pores
+model: interface:fluid_flow/channel_network
+material: water
+options:
+  INPUT:
+    design: {cell_size: 1, strut_diameter: 0.1, length_x: 1, length_y: 1, length_z: 1}
+    axis: x
+    inlet_pressure: 1 Pa
+    outlet_pressure: 0 Pa
+```
+
+Give `water` a density of `1000 kg/m^3` and a viscosity of `0.001 Pa s`.
+The flow is about 1.04808e-5 kg/s. Arrays `tail`, `head` and `mass_flow` give the
+orientation and signed rate of every channel. The summary identifies the reservoirs.
+
+| Interface | Additional inputs |
+| --- | --- |
+| `heat_transport/heat_transport_in_fluids` | Give the material a specific heat. Set `inlet_temperature`, `wall_temperature` and `conductance` in W/K per cell. |
+| `mass_transport/wall_mass_transfer` | Give `inlet_fraction` and `wall_fraction` by mass, and `conductance` in kg/s per cell. Both transfer studies can take `mass_flow` in channel order in place of the pressure settings. |
+| `heat_transport/conduction_network` | Set `hot` and `cold` in K, with thermal conductivity, density and specific heat on the material. Use a finite block. |
+| `solid_mechanics/beam_network` | Set `strain` and `increments`. Give the material an elastic modulus, Poisson ratio and yield strength. The elastic law and a fiber section are available. |
+| `damage_mechanics/member_failure` | Supply the beam properties and tensile strength, plus `weibull_modulus`, `reference_volume` in cubic metres and `seed`. Read the number broken and the avalanche count at each step. |
+
+For `solid_mechanics/particle_contact` use `particles` in version 3. Omit the design
+table and give `radii` in metres, `pairs` as zero-based particle indices and `overlaps`
+in metres in pair order. The default is Hertz contact with one elastic material.
 
 ## Point studies in a document
 
@@ -459,7 +494,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/ccc4cfd44458f6f20408eb9a126b5f43daecc8c1/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -470,7 +505,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/ccc4cfd44458f6f20408eb9a126b5f43daecc8c1/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/68558ee71c93513cea9ea4f4a1061377c10951e2/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
