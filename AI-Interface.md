@@ -152,7 +152,7 @@ transcript showing each tool call as it runs (`ai_interface/dialogue`; the serve
 `cancel_dialogue`, `list_dialogues`). A follow-up is answered with the conversation before it; each request is a
 session with provenance.
 
-![The dialogue with AIMMS](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_dialogue.png)
+![The dialogue with AIMMS](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/wiki/images/gui_dialogue.png)
 
 Since Version 1.0.10 the orchestrator has the database's `plot`, `report` and `export` too
 (manifest version 4, 35 tools; since Version 1.0.64 manifest 6, 47 tools, with the models' recorded studies
@@ -160,7 +160,7 @@ and the database's data records, `list_records` and `read_record`): a question a
 written in the projects folder (`scratch/fusion_materials/`) and named in the transcript, where a figure is drawn and
 every file opens at a click (the server's `read_output` and `open_output`, which the language model is not given).
 
-![A plot of the database in the dialogue](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_dialogue_plot.png)
+![A plot of the database in the dialogue](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/wiki/images/gui_dialogue_plot.png)
 
 ## Tests
 

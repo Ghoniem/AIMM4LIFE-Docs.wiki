@@ -230,7 +230,7 @@ out = d.create_output(cfg); result = d.run(cfg, out); out.finish(d.gather(cfg, r
   closed cell reaches D = 4.51 mm at 0.225 MPa; the helical band its limit at 0.078 MPa; the diamond lattice D = 4.50 mm
   at 1.83 MPa. The crowns' peak plastic strain is not converged under refinement (25 % between the finest meshes against
   the 5 % criterion): the plastic strains are lower bounds. Hoop strains and limit pressures converge.
-- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
+- **Report:** [`docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/zinc_stent_network/zinc_stent_network_report.pdf).
 
 ## The fiber laws (step 3)
 
@@ -342,7 +342,7 @@ study `studies/stent_solid_gallery.py` builds 20 designs of the generator as sol
 STEP (mm) and draws it off screen. Geometry only; the crimped state is the same rings on a smaller cylinder with
 equal ring centerline length, not a computed deformation.
 
-![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/stent_gallery_contact_sheet.png)
+![The 20 designs](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/wiki/images/stent_gallery_contact_sheet.png)
 
 - **Run**: `PYTHONPATH=. python -m material_models.networks.zinc_stent_network.studies.stent_solid_gallery`
   (about 36 minutes; `--designs <names>` builds some). It writes

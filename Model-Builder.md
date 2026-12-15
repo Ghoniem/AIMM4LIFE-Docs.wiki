@@ -14,7 +14,48 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Grain networks, dislocations and cracks in a document
+
+A version 3 component selects the representation in the table. The version 2
+encoding is `network` for the graph, grid and plane cases and `depth_profile`
+for the growth law. A study runs the same compiled implementation as the
+corresponding application. Install that application when using its bindings.
+The run records it in `implementation_provider`.
+
+| Version 3 component | Interface | Controls and results |
+| --- | --- | --- |
+| `graph` | `microstructure_evolution/boundary_network` | Set `grains`, `seed`, `spacing`, `end_time` and `samples`. The planar network retains its final vertices, segments and adjacent grains. The length history counts each shared boundary once. |
+| `grid` | `microstructure_evolution/lattice_grain_growth` | Set `dimension`, `size`, `grains`, `seed`, `march_seed`, `method`, `end_time` and `samples`. Inspect the initial and final labels, grain count, events and energy. |
+| `graph` | `microstructure_evolution/discrete_dislocations` | The Frank–Read source takes `steps`, `temperature` and `resolved_shear`. The arrays hold the final network and the histories of speed and plastic distortion in reduced units. |
+| `plane` | `damage_mechanics/crack_network` | The stationary reference disk study takes `steps`, `load_margin` and `network_sheet`. Read the workbook used for the run, total length in metres, tip and segment counts. |
+| `line` | `damage_mechanics/crack_growth_law` | Set `initial_length`, `temperature`, constant `intensity`, `law`, its `parameters`, `maximum_step` and the observation `times` in seconds. |
+| `grid` | `microstructure_evolution/phase_field` | Use `PERIODIC` and `TIME` for periodic grain growth in benchmark units. The same interface on a solid uses the tetrahedral settings. |
+
+All but the disk use a time-dependent step. Use `INPUT` for the controls in
+the first five rows. This version 2 example saves six periodic grain maps.
+
+```yaml
+aimms_document: 2
+name: periodic_grains
+components:
+  - id: grains
+    kind: network
+    physics:
+      - id: field
+        model: interface:microstructure_evolution/phase_field
+        options:
+          PERIODIC: {dimension: 2, cells: 64, grains: 30, seed: 1, method: threshold_dynamics}
+          TIME: {end_time: 40, time_step: 4, outputs: 5}
+studies:
+  - id: growth
+    steps: [{physics: [field], type: time_dependent}]
+```
+
+Read `labels` in `fields.npz` for the full maps. The solver also records the grain
+count and free energy at the sample times. The runnable checks are in
+`validation/tests/physics/test_document_remaining.py`.
 
 ## Line studies in a document
 
@@ -268,8 +309,8 @@ Since Version 2.0.46 (AIMMS 2, stage R22) a document may be written in version 3
 
 Every version 2 document migrates to version 3 without loss (`io.to_interface_document`) and is lowered back
 (`io.to_compile_form`); version 2 stays the compile form through 2.0.x, so the two forms of every tracked document
-compile to the same jobs byte for byte. A module interface (not an application) enters documents in stage R23. An
-option a model renamed keeps its old name through 2.0.x (`option_aliases` of `physics.yaml`). Each physics interface's
+compile to the same jobs byte for byte. Since 2.1.29 all 32 built interfaces have document runners.
+The examples above give the supported representations and settings. Each physics interface's
 contract is generated from its module's `declaration.yaml`, each application's from its `physics.yaml`.
 
 ## Couplings
@@ -447,7 +488,10 @@ document the Python API builds.
 Since Version 2.0.46 the tree follows version 3: Definitions (Parameters), Materials, each
 component with its representation and its Discretization, Simulations with their solver configuration, and Results;
 *add physics…* under a component lists the physics interfaces valid for its representation (the server's
-`list_physics_interfaces`) and adds the application chosen (module interfaces are listed until stage R23).
+`list_physics_interfaces`) and adds the chosen application or module interface.
+If an interface is disabled, the list names the component type to use or the missing solver.
+For example, the planar boundary network runs on a `graph` component. The periodic phase field
+requires the grain growth application on a `grid`. Its finite element solver on a `solid` works independently.
 
 The sketch toolbar's **Grid** checkbox shows or hides a grid anchored to the sketch origin. Its divisions adjust as
 you zoom, and the toolbar shows their spacing in the sketch's length unit. The choice is remembered on this machine;
@@ -530,7 +574,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -541,7 +585,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1d25cdf2c263eef115c86dc0cd4bd26be5300a49/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
