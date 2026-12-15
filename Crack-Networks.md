@@ -2,6 +2,19 @@
 
 `material_models/networks/brittle_fracture/`
 
+## Coupled compression in 2.1.22
+
+The new `pilot_lognormal_coupled_compression` case retains all 64 seed 1 flaws from the earlier
+compression movie. The 0.4 mm exclusion distance used to place flaws is independent of the smaller
+0.1984375 mm coalescence tolerance during growth.
+
+The disk and cracks now share one solve in this case. Linear boundary elements refine near cracks.
+A virtual extension closes the dislocation content at each mouth. Unilateral contact allows sliding
+and a closed tip can kink under nonzero shear. A first rim arrival alone allows the run to continue.
+The prescribed arcs stop at a spanning separation. Further crushing requires equilibrium and contact
+of the separate pieces. The study saves checkpoints every two steps and records the stress field for
+the movie. The earlier demonstration remains available for comparison.
+
 ## Growth rules in 2.1.21
 
 Crack growth now uses straight segments, distributes panels by length and evaluates each tip on the
@@ -191,7 +204,7 @@ level sets), the display layer's crack faces as lines on the upper face and the 
 thickness; `render_caption` writes the factors (20 and 50), the floor (1 µm) and the overshoot. The reference march's
 rendered movie (30 s at 30 fps, 512 samples, 8.3 min; Version 1.7.3) was removed from the repository
 (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is
-[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/643d1ab7febba1d8039392cc13da97f00ceb2f05/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
+[`animation_brittle_crack_growth.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/df438d88827d31451d10c638227d05e92c3f1727/media/visualization/animations/networks/brittle_fracture/animation_brittle_crack_growth.mp4). After break-through the constant factors carve gaps millimeters wide
 and draw the faces beyond the disk.
 
 ### Run it
