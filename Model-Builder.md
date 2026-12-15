@@ -14,7 +14,30 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/df438d88827d31451d10c638227d05e92c3f1727/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Solid mechanics in a document
+
+For a ramp followed by a hold, define a ramp function `pull` with argument `t` in seconds and output in Pa.
+Set the traction component on the loaded face to `pull(t)`. Choose a time-dependent study, put the end
+time in `TIME.end_time` and set `LOAD.steps` to the number of equal increments. For example, a ramp to
+10 MPa over 2 s with a 5 s end time and five increments gives 5, 10, 10, 10 and 10 MPa. This is a
+quasi-static load history. The solver omits inertia.
+
+- For orthotropy, enter the three Young moduli along axes 1, 2 and 3 and the shear moduli and Poisson
+  ratios in the order 12, 13, 23. The three rows of `ELASTICITY.axes` give the material directions.
+  Uniform heating uses three directional expansion coefficients.
+- For power-law creep, enter one exponent and one log base 10 coefficient per term in Pa and seconds.
+  The yield strength corresponds to the specified offset strain. The results separate plastic and creep strain.
+- For the dislocation-density law, give the point parameters in `DISLOCATION.parameters`. Damage is
+  frozen by default. Enabling it requires the five damage constants and a choice of driving stress.
+- Generalized plane strain ties the two end faces normal to z. Choose strain or resultant separately
+  for axial extension and the two curvatures. Use the thermo-viscoplastic solver for this condition.
+- To use a pressure record, put the `aerothermal_surface_load/1` record in `LOAD.surface_load`.
+  Set the pressure condition's `station` to the zero-based index. Give only one pressure source per face.
+
+The fields file records solved times in seconds. For the thermo-viscoplastic solid, `accepted_times_s`
+also records increments introduced when the solver subdivides a step.
 
 ## A document
 
@@ -326,7 +349,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/df438d88827d31451d10c638227d05e92c3f1727/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -337,7 +360,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/df438d88827d31451d10c638227d05e92c3f1727/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
