@@ -14,7 +14,48 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Transport in a document
+
+For a dry wall, add `surface: dry`, `supply_flux` in kg/m^2 s, `liquid_heat_capacity` in J/kg K
+and `seepage_temperature` in K to a `surface_energy_balance` condition. The wall uses
+`film_emissivity`. Supply zero suppresses evaporation. For either surface, set
+`vapor_pressure_material` to the name of a document material with a vapor pressure fit.
+The boiling point still supplies a diagnostic. The summary gives the number of evaluations
+outside the record on each boundary.
+
+For a periodic channel, use a single condition on two translated selections with identical
+triangulations. Leave both ends free of additional conditions and drive the flow with a body force.
+
+```yaml
+- id: ends
+  type: periodic_pair
+  selection: slab.side_3
+  settings: {partner: slab.side_1}
+```
+
+A species document can set `TRAPPING.law` to `saturable` or `dilute`. Specify the density in
+mol/m^3, capture in m^3/mol s and release in 1/s. The `recombination` condition takes a
+`coefficient` in m^4/mol s. The reported amount includes mobile and trapped species.
+A coupled reactions node can generate its rate from event stoichiometry. This example
+produces two molecules per source event and removes two per binary event.
+
+```yaml
+RATE_LAW:
+  kernel: generated
+  channels:
+    - {reactants: 0, products: 2, coefficient: "0.1 mol/m^3 s"}
+    - {reactants: 2, products: 0, coefficient: "0.3 m^3/mol s"}
+```
+
+Trapping, surface recombination and binary loss use lumped mass and exclude advection.
+On tetrahedra, `INTERFACE.form: grand_potential` uses the double well and requires
+`SOLUTE.molar_volume`, `initial_composition` and a reference composition, curvature, energy and
+diffusivity for each phase. One-sided antitrapping requires zero solid diffusivity.
+Choose explicit or semi-implicit solute transport. The phase step is explicit in either case.
+The saved fields include composition and chemical potential. The summary reports the largest
+change in the closed system's solute inventory and how many nucleation sites fired.
 
 ## Solid mechanics in a document
 
@@ -349,7 +390,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -360,7 +401,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/dd83a360789f6dc0cf5965f11379c8e6b4d178a1/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
