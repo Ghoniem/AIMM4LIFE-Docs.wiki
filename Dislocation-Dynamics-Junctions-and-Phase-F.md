@@ -17,11 +17,11 @@ the page says so and gives the measured value next to it.
 `PHASE_F_AND_J_PLAN.md`
 (status of October 22, 2026); the reports in
 `docs/Papers/crystal_plasticity_dislocation_dynamics/`:
-[`junction_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/crystal_plasticity_dislocation_dynamics/junction_plan_completion.pdf)
+[`junction_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/Papers/crystal_plasticity_dislocation_dynamics/junction_plan_completion.pdf)
 (with its parts `junction_completion_*.tex` and `junction_completion_data.json`),
-[`f8_acceptance_record.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/crystal_plasticity_dislocation_dynamics/f8_acceptance_record.pdf)
+[`f8_acceptance_record.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/Papers/crystal_plasticity_dislocation_dynamics/f8_acceptance_record.pdf)
 (tables in `f8_acceptance_tables.tex`) and
-[`basic_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/crystal_plasticity_dislocation_dynamics/basic_plan_completion.pdf);
+[`basic_plan_completion.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/Papers/crystal_plasticity_dislocation_dynamics/basic_plan_completion.pdf);
 the acceptance record
 `acceptance/DISLOCATION_DYNAMICS_ACCEPTANCE.md`;
 the model's `APPLICATION.md` (sections "Completion of the junction plan", "Absorbed loops and the minimum segment
@@ -278,7 +278,7 @@ refuses segments shorter than 10 b.
 Item F8 asks for one record that lists every row of the validation rungs V2 (Frank–Read sources, loops and
 dipoles) and V3 (junctions) with the test that holds it, and declares stages B3 and B4 complete only when every row
 that does not need stage B5 passes. That record is
-[`f8_acceptance_record.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/82f6afb150902787d7e30d710be9c5790e2ce9f6/media/docs/Papers/crystal_plasticity_dislocation_dynamics/f8_acceptance_record.pdf)
+[`f8_acceptance_record.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/Papers/crystal_plasticity_dislocation_dynamics/f8_acceptance_record.pdf)
 (runs of October 21, 2026, on one Apple M3 Max), mirrored in the acceptance record's last section.
 
 **Author's decisions of October 21, 2026.** F6 restated: junction maps against the line-tension model with region
