@@ -14,7 +14,37 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/ce56e647757c6b49b208f01ef43990eb00716721/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Surface mechanics in a document
+
+Use a stationary study on a meshed solid. In version 3 the component can also use
+`boundary_surface` or `shell` with the solid geometry and its mesh sequence.
+The module is `solid_mechanics`. Read Young's modulus and Poisson ratio from a document
+material at `PROPERTIES.temperature` in K.
+
+- `elastostatics_boundary` uses all outward triangles. Apply `fixed_displacement` and
+  `traction` conditions on named faces. Specify `held` as the axes to hold, for example
+  `xy`. Unspecified tractions are zero. Set `SOLVER.solver` to `direct` or `iterative`
+  and `INTERIOR.points` to a list of interior coordinates in metres. The VTU shows the
+  averages on the triangles. The arrays retain each collocation value.
+- `layered_shell` uses the faces in `SECTION.selection` or the full exterior. A support
+  on an adjacent face holds the common edge. Use `held: xyz` and `rotations: xyz` for
+  a clamp. Traction in Pa acts on shell faces. The shell can use a single material
+  and thickness, or a stack of document materials from inside to outside.
+
+For example, the following options heat a two-layer patch by 50 K. Each material must
+supply its thermal expansion coefficient in 1/K.
+
+```yaml
+SECTION:
+  section: layered
+  selection: slab.top
+  layers:
+    - {material: backing, thickness: "0.0006 m"}
+    - {material: coating, thickness: "0.0004 m"}
+THERMAL_STRAIN: {source: uniform, temperature_change: "50 K"}
+```
 
 ## Transport in a document
 
@@ -390,7 +420,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/ce56e647757c6b49b208f01ef43990eb00716721/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -401,7 +431,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/5a630d915351a2b59d0fcadbe2bb29eff152f137/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/ce56e647757c6b49b208f01ef43990eb00716721/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
