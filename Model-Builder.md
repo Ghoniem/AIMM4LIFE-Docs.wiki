@@ -14,7 +14,32 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/6273a093e85221c4c488bedf3a78df061cfa5a31/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Physics examples in the GUI
+
+Open a new or existing project and choose **Physics → Add Physics Example…** from the menu
+or ribbon. Search by problem, input or output, or filter by component. Select an example to
+inspect its physics, inputs and outputs. **Add to project** adds a component, its simulation and
+a dataset in one edit. It also adds any materials, conditions, functions and plot the example uses.
+The simulation runs only when you choose **Compute simulation**.
+
+- For a point calculation, search for **Mixed electrode potential**. Choose **Add to project**,
+  set **Potential** to `0.4` V and choose **Save inputs**, then **Compute simulation**.
+  The electrode potential under **Latest results** should read 0.4 V.
+- For a time history, add **Heat in a receding wall**. In **Find an input**, enter
+  `recession`. Set **Recession rate** to `0.00002 m/s`, save and compute. The surface
+  position reaches 0.0000001 m at 0.005 s. The plot uses the positions from the saved run.
+
+Edit list entries and records in their fields, or choose **Edit JSON** to add or remove entries.
+**Discard changes** restores the saved inputs. **Undo** and **Redo** work on saved edits.
+A repeated example gets its own names and leaves the earlier simulation intact. To add just
+one interface to a component you already have, choose **Add Physics Interface…**.
+
+The 40 examples cover 32 physics interfaces. A missing provider is identified before you add
+the example. Computing requires the corresponding solver. Thirty-five examples include plots.
+All examples report numerical results with a **Run summary**. For long arrays, the display
+gives the shape and the first and last values.
 
 ## Grain networks, dislocations and cracks in a document
 
@@ -574,7 +599,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/6273a093e85221c4c488bedf3a78df061cfa5a31/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -585,7 +610,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3581256e5e941ea972db00b1f7e7d18208e39d7e/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/6273a093e85221c4c488bedf3a78df061cfa5a31/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
