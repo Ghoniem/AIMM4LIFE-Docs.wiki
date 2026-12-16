@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/7b66f28eabd80d878e374975314b476200d26fdb/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## The model tree
 
@@ -94,7 +94,7 @@ list.
 ## Share a view and approve a click
 
 Open **Ask AIMM4LIFE**. To work inside the model builder, describe a task, select
-**Ask before each step** or **Approve the plan** and press **Do it**. For example, ask
+**Ask before each step** or **Approve the plan**, press **Enter** and choose **Do it for me**. For example, ask
 “Open the temperature condition on my plate and show me its settings.” The pilot can
 read the active project and current selection, use the application's commands, edit the
 document and check the resulting state. It can also request a click on a visible button
@@ -108,7 +108,7 @@ approve it. If a control disappears or changes, ask the pilot to read the window
    offers **Choose a window or screen…** through its own picker. In the browser the video
    track stops as soon as the frame is captured. Audio is off.
 3. Review the image and the provider name, then choose **Attach to next request** or **Discard**.
-   Use **Remove** to detach it. Send your question, choose **Guide me** or choose **Do it**.
+   Use **Remove** to detach it. Write your question, press **Enter** and choose **Guide me** or **Do it for me**.
    The preview replaces the usual Graphics picture for this request. The provider must support images.
 
 The assistant receives one snapshot with the request. It can still read the application's
@@ -139,13 +139,17 @@ Choose **Ask AIMM4LIFE** on the ribbon. The **Assistant** menu and **Ask about T
 open the same pane. You can hide it and reopen it without losing your place. **New dialogue**
 clears the conversation and its source selections. Switching projects also starts a new dialogue.
 
-- Press **Enter** to ask a question on any subject. Use **Shift+Enter** for a new line.
-  You can also speak or attach files. An open project supplies its name, path, revision,
+- **Two ways in (2.1.39).** Type a request and press **Enter** (**Shift+Enter** is a new line), or press **Speak**,
+  say it and pause for five seconds. Either way a choice opens: **Guide me** or **Do it for me**; nothing is sent
+  until you choose (click, **G** or **D**, or **Enter** again for Guide me; **Esc** goes back). After speaking you
+  can say the choice too. There is no Send button. Under **Guide me** a plain question is answered in words and a
+  thing to do is shown step by step.
+  You can also attach files. An open project supplies its name, path, revision,
   component list and current selection. A general answer can use the model's own knowledge.
 - Open **Sources** to let the assistant read the manual, the AIMMS checkout, GitHub or a
   configured Overleaf project. See [source access and credentials](AI-Interface#the-dialogue-in-the-gui).
 - Choose **Guide me** to highlight a command. Click the highlighted command for the next step.
-- To review a change before applying it, choose **Propose changes** and press **Do it**.
+- To review a change before applying it, choose **Propose changes**, then **Do it for me**.
   Review the changes in Settings and choose **Accept** or **Reject**. The other choices
   let you approve each step, approve a plan or allow autonomous actions. **Stop** interrupts
   the pilot and **Undo All** restores its document edits.
@@ -167,7 +171,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/7b66f28eabd80d878e374975314b476200d26fdb/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -810,7 +814,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/7b66f28eabd80d878e374975314b476200d26fdb/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -821,7 +825,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/7b66f28eabd80d878e374975314b476200d26fdb/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
