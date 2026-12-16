@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## The model tree
 
@@ -39,6 +39,52 @@ Since Version 2.1.36 the **Model Builder** works as COMSOL's does.
   and a small arrow. Click the strip to close or open the section. A closed section keeps what you typed in it and
   stays closed on the next node that has it. The dialogs (a geometry feature, a mesh operation, the geometry
   panel, **Couple To…**, **Link Scales…**, **From a Hand Sketch**, a model's card) have the same strips.
+
+## Settings: units, expressions, parameters and functions
+
+Since Version 2.1.37 a field of Settings tells you what it takes while you fill it.
+
+- **Unit and range.** A field that holds a quantity shows its unit at the right of its box, and under it the range
+  its model declares. A bare number is in that unit; a quantity is written with it (`600 K`). Units are compared,
+  never converted.
+- **Expressions.** Write an expression of the document's parameters in any numeric field: `2*L`, `T0 + dT`,
+  `sqrt(a)*b`. Its value appears under the box as you type. A unit other than the field's, an unknown name or a
+  value outside the range is marked in red with its reason, before you press **Check**.
+- **A parameter or a function from the list.** Press the small `ƒ` beside the box. Choosing a parameter writes its
+  name where the cursor is. Where the setting accepts a function of time (the conditions of heat transport in solids
+  and of the solid continuum), the list also holds the document's functions: choosing one writes `name(t)`, so a
+  heat flux follows that function during the simulation. Define the function first under
+  **Definitions › Functions**.
+- **Changed fields.** A field that differs from its default carries a dot and a button `↺` that puts the default
+  back. A section's strip says how many of its fields are changed.
+- **Keys.** Enter saves the form. Esc puts back what the field held when the form opened. Tab takes the first name
+  offered while you type one. F2 puts the cursor in the first field of Settings. In the tree, the arrow keys move
+  between rows, Right opens a branch and Left closes it.
+- **One node, one pane.** Select a physics to see its boundary conditions, its options and, under **Node**, its
+  identifier, model and material. Select a condition to see its settings. The tree no longer has rows named
+  `options` and `settings`.
+- **Faces.** With a condition's **Boundary Selection** open and the component drawn, click a named face in the
+  Graphics window: it joins the selection. Hold Shift to add more.
+
+## Speak to the window
+
+Press **🎤 Command** (or Ctrl+Shift+Space; hold it to talk and release to act) and say:
+
+| Say | It does |
+|---|---|
+| a command's name: "add block", "build mesh", "couple to", "model diagram" | the command, as a click on its button; if it cannot be done now, you hear why |
+| "select heat flux", "go to results" | selects that node of the tree |
+| "expand geometry", "collapse all" | opens or closes branches |
+| "set flux to two thousand watts per square meter" | writes `2000 W/m^2` into that field of the open Settings, highlighted and not saved |
+| "set flux to function pulse" | writes `pulse(t)` |
+| "save" | saves the open Settings |
+| "the second one" | chooses among the candidates just listed by number |
+| "yes", "no", "stop", "undo all" | answers, stops or undoes the assistant |
+| anything else, with a document open | goes to the assistant as **Do it**, at the level of autonomy you chose |
+
+Numbers and units are read on your machine: "five hundred kelvin" is `500 K`, "ten to the minus three per second"
+is `1e-3 1/s`. The words heard and what they were read as stand beside the voice button. Say "what can I say" for the
+list.
 
 ## Share a view and approve a click
 
@@ -116,7 +162,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -759,7 +805,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -770,7 +816,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
