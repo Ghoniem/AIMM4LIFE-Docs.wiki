@@ -14,7 +14,47 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/2a191d739303d144181f46e873a0d9aa5808e2f2/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/2009acff955c02788e14fc6939db14865acf5021/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## Share a view and approve a click
+
+Open **Ask AIMM4LIFE**. To work inside the model builder, describe a task, select
+**Ask before each step** or **Approve the plan** and press **Do it**. For example, ask
+“Open the temperature condition on my plate and show me its settings.” The pilot can
+read the active project and current selection, use the application's commands, edit the
+document and check the resulting state. It can also request a click on a visible button
+in Model Builder, Settings or Graphics. Review the button name and panel before you
+approve it. If a control disappears or changes, ask the pilot to read the window again.
+
+### Share one image
+
+1. Hide passwords, API keys and private documents. Choose **Share view…** in the assistant pane.
+2. On macOS or Windows, choose **AIMM4LIFE window** or **Main display**. A supported browser
+   offers **Choose a window or screen…** through its own picker. In the browser the video
+   track stops as soon as the frame is captured. Audio is off.
+3. Review the image and the provider name, then choose **Attach to next request** or **Discard**.
+   Use **Remove** to detach it. Send your question, choose **Guide me** or choose **Do it**.
+   The preview replaces the usual Graphics picture for this request. The provider must support images.
+
+The assistant receives one snapshot with the request. It can still read the application's
+updated controls as the pilot works. A follow-up needs a new snapshot to see new pixels.
+The local session records the image size and hash. Descriptions the model writes about the
+image can remain in the transcript. Desktop previews expire after five minutes.
+
+### Click in another application on macOS
+
+Keep the target visible beside AIMM4LIFE on the main display. Share **Main display** and
+enable **Allow Do it to propose one click in another app** in the preview. Choose a pilot
+level and **Do it**. Check the marked point and the proposed action. **Click once** posts
+one left click. **Refuse** rejects it and **Stop** ends the request. This decision is
+required even in **Autonomous** mode. The target is checked again locally before the click.
+The check can fail if the window moves, another window covers it or its contents change.
+The first click may only activate the other application. Verify the result before continuing.
+
+macOS may ask for **Screen & System Audio Recording** for capture and **Accessibility** for
+mouse control under **System Settings → Privacy & Security**. Grant only the access you want
+and reopen the app if prompted. External clicks are limited to the macOS desktop launcher.
+**Undo All** applies to journaled model changes. It cannot reverse actions in other applications.
 
 ## Assistant and boundary conditions
 
@@ -52,7 +92,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2a191d739303d144181f46e873a0d9aa5808e2f2/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -645,7 +685,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2a191d739303d144181f46e873a0d9aa5808e2f2/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -656,7 +696,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2a191d739303d144181f46e873a0d9aa5808e2f2/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
