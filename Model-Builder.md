@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/2009acff955c02788e14fc6939db14865acf5021/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## Share a view and approve a click
 
@@ -92,7 +92,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -348,6 +348,38 @@ diffusivity for each phase. One-sided antitrapping requires zero solid diffusivi
 Choose explicit or semi-implicit solute transport. The phase step is explicit in either case.
 The saved fields include composition and chemical potential. The summary reports the largest
 change in the closed system's solute inventory and how many nucleation sites fired.
+
+## Plot solid fields on the undeformed or deformed geometry
+
+Select **Solid mechanics** in Model Builder. Under **Surface plot**, choose the simulation
+if several use this physics. Open **Field** to choose a quantity. The same controls appear
+under the physics options, at **Results → + plot** and when selecting a solid surface plot.
+
+| Field group | Quantities | Units |
+|---|---|---|
+| Stress | von Mises stress and xx, yy, zz, xy, yz, xz | Pa |
+| Total strain | Equivalent strain and xx, yy, zz, xy, yz, xz | Dimensionless |
+| Displacement | Magnitude and signed x, y, z components | m |
+| Material history | Equivalent plastic strain, equivalent creep strain, damage | Dimensionless |
+
+Select **Undeformed** for the reference geometry or **Deformed** to move the displayed
+nodes by the displacement at the selected state. A scale factor of 1 shows the computed
+motion. Choose a preset or type a nonnegative factor, for example 50 to magnify small
+motions. This leaves the scalar values and the solved mesh unchanged. **Saved state**
+defaults to the last state. Use **By index** to select another state, starting at zero.
+
+**Plot field** draws a preview from the saved simulation. **Add to Results** creates a plot
+and a dataset if needed. Use **Save plot** on an existing plot to update its settings.
+**View settings** opens the colour, camera and image controls in the VTK viewer.
+The plot title gives the displayed geometry and scale. Existing solid continuum runs with
+the mesh, stresses and displacements in `fields.npz` work without repeating the solve.
+
+The three off-diagonal strain choices are tensor shear components, half the engineering
+shear strains. Equivalent strain is the square root of two thirds of the squared norm of
+the deviatoric total small strain. It includes the total displacement response and differs
+from the accumulated equivalent plastic strain. Element stresses, strains and invariants
+are averaged to vertices using undeformed element volumes. A nodal colour legend can
+therefore show a lower peak than the maximum element stress in the run summary.
 
 ## Solid mechanics in a document
 
@@ -685,7 +717,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -696,7 +728,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/2009acff955c02788e14fc6939db14865acf5021/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
