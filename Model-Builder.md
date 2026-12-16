@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## The model tree
 
@@ -58,8 +58,13 @@ Since Version 2.1.37 a field of Settings tells you what it takes while you fill 
 - **Changed fields.** A field that differs from its default carries a dot and a button `↺` that puts the default
   back. A section's strip says how many of its fields are changed.
 - **Keys.** Enter saves the form. Esc puts back what the field held when the form opened. Tab takes the first name
-  offered while you type one. F2 puts the cursor in the first field of Settings. In the tree, the arrow keys move
-  between rows, Right opens a branch and Left closes it.
+  offered while you type one. In the tree, the arrow keys move between rows, Right opens a branch and Left closes it.
+- **The menu of a node (2.1.38).** A right click on any node opens its full menu: the conditions or Add commands it
+  takes, then Move Up (Ctrl+Up), Move Down (Ctrl+Down), Duplicate (Ctrl+D), Delete (Del), Disable or Enable (F3),
+  Rename (F2), Settings and Help (F1). A command that cannot be done is gray with its reason. Rename writes the
+  node's label in its row and never changes its identifier; on a parameter, a material or a selection, which have
+  no label, F2 puts the cursor in the first field of Settings. A number written in a sum takes the other term's
+  unit (`T0 + 50`). The strip **Node** is open for a condition.
 - **One node, one pane.** Select a physics to see its boundary conditions, its options and, under **Node**, its
   identifier, model and material. Select a condition to see its settings. The tree no longer has rows named
   `options` and `settings`.
@@ -162,7 +167,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -805,7 +810,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -816,7 +821,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/8ed28a9f41ad0fedbd8bc1ee9967a2a099aa86e6/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/bae57a658ebebf08c7d68c600d64f2e22a7e95fa/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
