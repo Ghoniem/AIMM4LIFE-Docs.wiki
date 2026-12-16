@@ -14,7 +14,7 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/Papers/model_builder/model_builder_report.pdf).
 
 ## Share a view and approve a click
 
@@ -92,7 +92,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -348,6 +348,24 @@ diffusivity for each phase. One-sided antitrapping requires zero solid diffusivi
 Choose explicit or semi-implicit solute transport. The phase step is explicit in either case.
 The saved fields include composition and chemical potential. The summary reports the largest
 change in the closed system's solute inventory and how many nucleation sites fired.
+
+## Use ParaView on a Mac
+
+Install [ParaView](https://www.paraview.org/download/) in Applications. If you use Homebrew, run
+`brew install --cask paraview`. In the AIMM4LIFE desktop application, open **Results → ParaView**.
+Settings shows the application path. Select a completed run or an export, then a file. For example, choose
+`solid.vtu` for a solid result or `temperature.pvd` for a heat history. **Refresh results** updates this list.
+
+- **View in Graphics** reads the surface with ParaView and displays it inside AIMM4LIFE. The initial view uses
+  the last saved time. Select a field, a saved time and, for a vector, its magnitude or a signed component.
+  Click **View in Graphics** again to apply your choices. The menu distinguishes point values from cell values.
+  Use **View settings** to adjust the colour range, camera and edges or save a PNG.
+- **Open in ParaView** opens the selected file in a separate Mac window. Click **Apply** in ParaView if
+  prompted. Use the pipeline for slices, volume filters, animation, tables and export. The full application
+  also handles files that are too large for the in-app view or have no surface.
+
+Both actions use saved results. You can inspect an existing run without repeating the solve. If the installed
+application has no `pvpython`, use **Open in ParaView**. The Mac controls require the desktop app.
 
 ## Plot solid fields on the undeformed or deformed geometry
 
@@ -717,7 +735,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -728,7 +746,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/c23a8df6a41bef51811a98578bbc66a37676d81c/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
