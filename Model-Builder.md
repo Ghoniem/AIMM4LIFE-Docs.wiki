@@ -14,7 +14,31 @@ assistant (the AI interface's edits proposed as a diff to accept or reject) and 
 packaging, a window of its own over the GUI, came in Version 1.0.6.
 
 The design and implementation are written up in the model builder report,
-[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/Papers/model_builder/model_builder_report.pdf).
+[`docs/Papers/model_builder/model_builder_report.pdf`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/Papers/model_builder/model_builder_report.pdf).
+
+## The model tree
+
+Since Version 2.1.36 the **Model Builder** works as COMSOL's does.
+
+- **Toggle arrows.** Every branch has a small arrow at its left. Click it, or double-click the branch's name, to
+  close or open the branch. **Expand All** and **Collapse All** stand above the tree. What you close stays closed the
+  next time the window opens.
+- **Pull-down menus.** The tree holds nodes only. To add a node, right-click the branch it belongs to, or press the
+  small arrow at the right end of its row, and choose the command: **Add Parameter** on *Parameters*,
+  **Add Physics…**, **Add Selection**, **Add Condition** and **Couple To…** on a component, **Add Study** on
+  *Simulations*, **Add Dataset**, **Add Plot** and **Add Export** on *Results*. The same commands are in the menu bar
+  and on the ribbon. The geometry node opens the Geometry menu and the mesh node the Mesh menu.
+- **Conditions under their physics.** A physics' menu lists the conditions it declares. Choose one, select its faces
+  and apply it: the condition is a node directly under that physics.
+- **Icons and indentation.** Each node has a small colored icon of its kind, the same icon its command carries in
+  the menus and on the ribbon: violet for definitions, blue for geometry and components, orange for materials, red
+  for physics and conditions, teal for the mesh, green for simulations, magenta for results. A command that cannot be
+  done is gray. Each level is set in by one equal step.
+- **Filter.** Type a few letters in **Type filter text** to see only the nodes whose names contain them.
+- **Settings in sections.** In the Settings pane each group of settings stands under a tinted strip with its name
+  and a small arrow. Click the strip to close or open the section. A closed section keeps what you typed in it and
+  stays closed on the next node that has it. The dialogs (a geometry feature, a mesh operation, the geometry
+  panel, **Couple To…**, **Link Scales…**, **From a Hand Sketch**, a model's card) have the same strips.
 
 ## Share a view and approve a click
 
@@ -78,8 +102,8 @@ clears the conversation and its source selections. Switching projects also start
 ### Apply a boundary condition to faces
 
 1. Expand the component in **Model Builder**. Select its physics, for example **Heat transport
-   in solids**. Open **Boundary conditions** in Settings, or right-click the physics and choose
-   a condition. The **+ boundary condition…** child opens the same list.
+   in solids**. Open **Boundary conditions** in Settings, or right-click the physics (or press the arrow at the right of its row) and choose
+   a condition. **Boundary Conditions…** at the foot of that menu opens the same list.
 2. Choose one or more faces or a boundary selection. For a drawn solid, use **Pick in Graphics**,
    hold Shift to select more faces and choose **Use picked faces**. Check the names before
    applying. One name can represent several faces. Click the × on a name to remove it.
@@ -92,7 +116,7 @@ transport, then choose **Solid mechanics → Pressure** and apply `1000 Pa` to b
 Each physics keeps its own conditions, even on the same faces. A volumetric heat source
 belongs to a domain and remains available through the component's condition editor.
 
-![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_assistant_boundaries.png)
+![The pressure editor on two end faces, with Ask AIMM4LIFE open](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 | Physics | Face conditions |
 |---|---|
@@ -371,7 +395,7 @@ application has no `pvpython`, use **Open in ParaView**. The Mac controls requir
 
 Select **Solid mechanics** in Model Builder. Under **Surface plot**, choose the simulation
 if several use this physics. Open **Field** to choose a quantity. The same controls appear
-under the physics options, at **Results → + plot** and when selecting a solid surface plot.
+under the physics options, at **Add Plot** in the menu of **Results** and when selecting a solid surface plot.
 
 | Field group | Quantities | Units |
 |---|---|---|
@@ -648,7 +672,7 @@ document the Python API builds.
 
 Since Version 2.0.46 the tree follows version 3: Definitions (Parameters), Materials, each
 component with its representation and its Discretization, Simulations with their solver configuration, and Results;
-*add physics…* under a component lists the physics interfaces valid for its representation (the server's
+**Add Physics…** in a component's menu lists the physics interfaces valid for its representation (the server's
 `list_physics_interfaces`) and adds the chosen application or module interface.
 If an interface is disabled, the list names the component type to use or the missing solver.
 For example, the planar boundary network runs on a `graph` component. The periodic phase field
@@ -735,7 +759,7 @@ Since Version 1.0.3 the window follows COMSOL's scheme: the regions are boxes wi
 them (Project, Model, Run, Results), and the main command of each group is the stronger button. Its colors are darker
 since Version 1.0.4.
 
-![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_window.png)
+![The GUI at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_window.png)
 
 Since Version 2.0.82 (the GUI plan's stages G1 and G2) the window is **AIMM4LIFE**'s: a title bar with
 the product's name and the three M's (multiscale, multiphysics, microstructure, each lit when the open model has such
@@ -746,7 +770,7 @@ AIMM4LIFE*; the paragraphs below keep the names of the versions they describe. T
 models by class, category and model, and makes a study from a model's example by a choice alone. The commands, menus
 and tabs are data of the model server (`describe_gui_shell`).
 
-![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/491405194bd0430004cd4478c7ed6744e3ae785e/media/docs/wiki/images/gui_window_aimm4life.png)
+![The AIMM4LIFE window at 1280 by 800](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/881143f0497cbc819faa2eacd1521d030b492fda/media/docs/wiki/images/gui_window_aimm4life.png)
 
 Since Version 2.0.88 (stages G3, G4's first part and G4b): **Material Models** opens a browser in the
 Settings box (Browse by class, category and model; My Studies; Propose a New Model by emulating one). The **Graphics
