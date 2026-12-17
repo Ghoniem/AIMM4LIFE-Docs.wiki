@@ -58,5 +58,5 @@ as gaps, turning) and the scene export `deformed_solid`, the printed lattice's (
 `lattice_scene_export.py`): its solid moved and torn by every state, in millimeters (Version 1.7.6).
 The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones
 made the original way); the model's movie is
-[`animation_foam_compression.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/7b66f28eabd80d878e374975314b476200d26fdb/media/visualization/animations/networks/grain_edge_foam_ligament_network/animation_foam_compression.mp4),
+[`animation_foam_compression.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/f0a2082d6e0440eb7dc369182570e264fea3bd29/media/visualization/animations/networks/grain_edge_foam_ligament_network/animation_foam_compression.mp4),
 the same run of the preset `reference` drawn by the model's own animation `deformation` through `make_animation`.
