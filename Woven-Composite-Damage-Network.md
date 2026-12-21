@@ -307,5 +307,5 @@ deformed midline (`textile_geometry.deformed`, a broken core splitting its yarn)
 the midline's edges with the broken cores. The MP4's tenfold magnification is a display copy that **is the MP4's
 drawing exactly** (a per-point offset with the factor 10); a piece whose section folds is a centerline, drawn as a tube
 as the MP4 draws it. The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is 
-[`animation_woven_coupon_damage.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/5e891a84e8019e8ddb50e093634f4d2dd9eae659/media/visualization/animations/networks/woven_carbon_composite_damage_network/animation_woven_coupon_damage.mp4)
+[`animation_woven_coupon_damage.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/ff5db02c822a25a1504a87974dfd3484480794ff/media/visualization/animations/networks/woven_carbon_composite_damage_network/animation_woven_coupon_damage.mp4)
 (the same run).
