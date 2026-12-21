@@ -99,4 +99,4 @@ magnified. The march's `KeptMarch` now lives in `ligament_network/kept_states.py
 (the study `failure_sequence`'s settings and brittle rule, assumed constants, on 3 x 3 x 3 Kelvin cells) was removed from the
 repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie of a
 Kelvin lattice in tension is
-[`kelvin_lattice_tension.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bd7919c41abcfddc2a8a52b84edcfdd69410b3a7/media/visualization/animations/networks/printed_lattice_ligament_network/kelvin_lattice_tension.mp4).
+[`kelvin_lattice_tension.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/3d0a3846c9c1a8a5cd79b325ac38ca9dc28046ab/media/visualization/animations/networks/printed_lattice_ligament_network/kelvin_lattice_tension.mp4).
