@@ -6,7 +6,7 @@
 
 **AIMM4LIFE™ helps engineers predict how a material changes in service and what those changes mean for the life of a component.** Two parts made from the same alloy can have different service lives. The way each was processed, the temperatures it reached, and the loads and environments it experienced all leave a record in its microstructure. AIMM4LIFE uses that evolving internal structure to predict how the material will respond to the next load, thermal cycle, or period of exposure.
 
-![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/b63d5f55034b1a8ad3112fb56d09db966f35366f/media/docs/wiki/images/aimm4life-graph-to-life.svg)
+![Networks, continua and state transitions share an abstract graph. Microstructure, multiphysics and multiscale modeling combine to predict time or cycles to a damage limit.](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/03c71f9ebbc8faa9b60255b82ee204202b88dacc/media/docs/wiki/images/aimm4life-graph-to-life.svg)
 
 Developed by Digital Materials Solutions, Inc., AIMM4LIFE (AIMMS in the code) brings together **three M’s — Microstructure, Multiphysics, and Multiscale**.
 
