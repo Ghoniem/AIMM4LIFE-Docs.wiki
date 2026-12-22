@@ -76,4 +76,4 @@ semi-axes, turned by the map, placed at the center: the MP4's particles exactly)
 mapped meshes, the die's edges, floor and piston, the mean stress per particle; the MP4's turbo on a logarithmic scale
 with limits fixed over the run; nothing interpolated. Blender's own import of an instancer keeps no instance attribute,
 so the final tier draws instancers itself. The rendered movie of that release was removed from the repository (author decision 2026-11-13: the tracked movies are the ones made the original way); the model's movie is 
-[`animation_pebble_bed_compaction.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8288a88a7ece447ccf477841dc32bb6971d637c1/media/visualization/animations/networks/packed_particle_network/animation_pebble_bed_compaction.mp4).
+[`animation_pebble_bed_compaction.mp4`](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bd4577e1d7203f19f34985f09967961a199428c1/media/visualization/animations/networks/packed_particle_network/animation_pebble_bed_compaction.mp4).

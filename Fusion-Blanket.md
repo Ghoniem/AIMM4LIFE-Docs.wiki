@@ -112,7 +112,7 @@ inboard_segment_solid_model.write_step_files(built, "step")
 ```
 
 **The assembly movie** (`studies/inboard_assembly_movie.py`, 61.6 s, 1920 x 1080;
-[the movie](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8288a88a7ece447ccf477841dc32bb6971d637c1/media/visualization/animations/continua/fusion_blanket/inboard_segment_assembly.mp4);
+[the movie](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bd4577e1d7203f19f34985f09967961a199428c1/media/visualization/animations/continua/fusion_blanket/inboard_segment_assembly.mp4);
 [Animations](Animations)): on a shortened display segment the inserts, the stagnant and the breeding lead-lithium, the
 channel zone, the manifolds, the side and the top closure arrive in nine steps, each along the machine's axis and
 seating where the built model has it; an exploded view closes; the view pulls back to the full 7 m and ends on the cut at
@@ -185,7 +185,7 @@ at twice the size). The model's document shows them, with the pictures of stage 
 its rows.
 
 **The assembly movie of the outboard segment** (`studies/outboard_assembly_movie.py`, 60.4 s, 1920 x 1080;
-[the movie](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/8288a88a7ece447ccf477841dc32bb6971d637c1/media/visualization/animations/continua/fusion_blanket/outboard_segment_assembly.mp4);
+[the movie](https://github.com/Ghoniem/AIMM4LIFE-Docs/blob/bd4577e1d7203f19f34985f09967961a199428c1/media/visualization/animations/continua/fusion_blanket/outboard_segment_assembly.mp4);
 [Animations](Animations)): driven by the sequence's data of stage B3. The second blanket's steel stands and what it
 holds rises in place; the zone of its helium manifolds seats from behind, and the tungsten shells, the first blanket's
 manifold zone and the first blanket arrive from the plasma's side, each along the radial line of the sector's middle
