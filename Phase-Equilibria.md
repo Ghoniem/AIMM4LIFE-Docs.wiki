@@ -24,7 +24,7 @@ first binary of Zr-Fe-Cr (`parameters/cr_fe_lafaye_2021.yaml`, 48 parameters, T1
 invariant as a number, so E9 holds the diagram to readings of its Fig. 3, each with its tolerance: the eutectoid
 sigma = bcc + bcc at 773.4 K (read 771 +- 8 K), the liquidus minimum and the gamma loop.
 
-![The Cr-Fe phase diagram computed by AIMMS from Lafaye et al. (2021)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/cr_fe_phase_diagram.png)
+![The Cr-Fe phase diagram computed by AIMMS from Lafaye et al. (2021)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/cr_fe_phase_diagram.png)
 
 *Cr-Fe computed from the transcribed description (lines), with the readings of the paper's Fig. 3 (circles). Drawn by
 `validation/tests/kinetics_and_thermodynamics/computed_phase_diagrams/scripts/draw_cr_fe_diagram.py`.*
@@ -35,7 +35,7 @@ and their mass fractions, the liquidus, solidus and solvus, property diagrams, m
 solidification paths through the description port. The Cu-Li and ternary interactions are gaps taken as zero; Mn and Ti
 are refused until Mn-Zn and Ti-Zn assessments are supplied.
 
-![LiZn4 and epsilon CuZn4 over the alloy space at 310 K](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/zinc_rich_corner_310K.png)
+![LiZn4 and epsilon CuZn4 over the alloy space at 310 K](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/zinc_rich_corner_310K.png)
 
 *Mass fractions of LiZn4 (a) and epsilon CuZn4 (b) at 310 K over Li 0-1.0 and Cu 0-2.0 wt%. Drawn by
 `studies/zinc_alloy_space_study.py`.*
@@ -111,7 +111,7 @@ of the reading of a flat drawn extremum. By the author's decision D15, Fe-Zr's C
 interactions, the one the papers' figures were drawn with: Fe-Zr's two C15 reactions are now met. D16 plans the
 zinc-rich corner of Zn-Li-Cu-Mn-Ti for the zinc stent plan (Zn-Cu-Li first; Mn-Zn and Ti-Zn wait for their papers).
 
-![Nb-Zr computed by AIMMS from Lafaye et al. (2019)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/nb_zr_phase_diagram.png)
+![Nb-Zr computed by AIMMS from Lafaye et al. (2019)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/nb_zr_phase_diagram.png)
 
 *Nb-Zr from Table 3 (lines), with readings of the paper's Fig. 5 (circles); panel (b) the bcc gap and the monotectoid,
 with the measured monotectoid temperatures. Drawn by `scripts/draw_nb_zr_diagram.py`.*
@@ -123,7 +123,7 @@ Fe-Zr end members are printed in none of the papers in hand, so C14 is left out 
 Supplementary Materials are in hand) and the computed section is not the paper's wherever C14 is stable; the C15 field
 near Cr2Zr meets Figs. 11-13 at all 18 readings.
 
-![Cr-Fe-Zr at 973 K computed without C14, and the C15 field against the paper's sections](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/cr_fe_zr_section.png)
+![Cr-Fe-Zr at 973 K computed without C14, and the C15 field against the paper's sections](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/cr_fe_zr_section.png)
 
 *(a) Cr-Fe-Zr at 973 K computed without C14 (not the paper's Fig. 11); (b) the C15 field near Cr2Zr at 973, 1073 and
 1148 K against readings of Figs. 11-13 with their tolerances. Drawn by `scripts/draw_cr_fe_zr_section.py`.*
@@ -136,12 +136,12 @@ Fig. 3, a strict expected failure until the journal's Table 2 is checked. Fe-Zr 
 (at most 0.81 K), C15's congruent maximum and the pure elements; two misses come from a second printed C15 interaction
 the figure was not drawn with, and two reactions of C36 are 25.5 K low with no cause found.
 
-![Cr-Zr computed by AIMMS from Lafaye et al. (2019)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/cr_zr_phase_diagram.png)
+![Cr-Zr computed by AIMMS from Lafaye et al. (2019)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/cr_zr_phase_diagram.png)
 
 *Cr-Zr from Table 2 as printed (lines), with readings of the paper's Fig. 3: the solid state (circles) and the
 equilibria with the liquid, not reproduced (crosses). Drawn by `scripts/draw_cr_zr_diagram.py`.*
 
-![Fe-Zr computed by AIMMS from Lafaye et al. (2020)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/fe_zr_phase_diagram.png)
+![Fe-Zr computed by AIMMS from Lafaye et al. (2020)](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/fe_zr_phase_diagram.png)
 
 *Fe-Zr from Table 5 (lines), with readings of the paper's Fig. 8 (circles); panel (b) the reactions of C36. Drawn by
 `scripts/draw_fe_zr_diagram.py`.*
@@ -153,7 +153,7 @@ invariants, data tier T2 with standard errors (D10); E10 is measured by hand (D1
 round-off differences); model 2
 starts in parallel (PE6, D12); published atomistic values with their references are data tier T3 (D13).
 
-![The Cu-Zn phase diagram computed by AIMMS from Kowalski and Spencer (1993), with the paper's calculated invariants](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d576c87eec39cbfdc3e4b31033b3f51c5bba3c0e/media/docs/wiki/images/cu_zn_phase_diagram.png)
+![The Cu-Zn phase diagram computed by AIMMS from Kowalski and Spencer (1993), with the paper's calculated invariants](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/3fd0865ed831ba3ebcc6ef5f909487399ad42346/media/docs/wiki/images/cu_zn_phase_diagram.png)
 
 *Cu-Zn computed from the transcribed description (lines), with the paper's calculated invariants of Table 1 (circles). The dashed line at 229 C, beta decomposing into alpha + gamma, is an artifact: the ordering of beta' is not represented. Drawn by `validation/tests/kinetics_and_thermodynamics/computed_phase_diagrams/scripts/draw_cu_zn_diagram.py`.*
 
