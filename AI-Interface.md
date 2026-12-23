@@ -180,7 +180,7 @@ The provider receives excerpts the assistant reads. Select only projects you can
 that provider. Unchecking a source prevents further reads. Earlier excerpts remain in the
 conversation until you start a new one. Each request has a server session with provenance.
 
-![Ask AIMM4LIFE beside a plate with heat transport and solid mechanics](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/e52e9502609a76bc9ff2381d76f7c1004ac63493/media/docs/wiki/images/gui_assistant_boundaries.png)
+![Ask AIMM4LIFE beside a plate with heat transport and solid mechanics](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/b3740211b3e1e936cdf8d7a38e8142b83715a575/media/docs/wiki/images/gui_assistant_boundaries.png)
 
 Since Version 1.0.10 the orchestrator has the database's `plot`, `report` and `export` too
 (manifest version 4, 35 tools; since Version 1.0.64 manifest 6, 47 tools, with the models' recorded studies
@@ -188,7 +188,7 @@ and the database's data records, `list_records` and `read_record`): a question a
 written in the projects folder (`scratch/fusion_materials/`) and named in the transcript, where a figure is drawn and
 every file opens at a click (the server's `read_output` and `open_output`, which the language model is not given).
 
-![A plot of the database in the dialogue](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/e52e9502609a76bc9ff2381d76f7c1004ac63493/media/docs/wiki/images/gui_dialogue_plot.png)
+![A plot of the database in the dialogue](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/b3740211b3e1e936cdf8d7a38e8142b83715a575/media/docs/wiki/images/gui_dialogue_plot.png)
 
 ## Tests
 
