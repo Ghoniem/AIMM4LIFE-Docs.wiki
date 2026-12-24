@@ -31,7 +31,7 @@ A conservation law can be written in two equivalent pictures. In the continuum p
 
 where $`\mathbf B`$ is the signed incidence matrix of the network (Figure 1). The thesis of this manuscript is that one may look at the physical world in either way, and that the translation between the two is exact rather than metaphorical.
 
-![Figure 01](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-01.png)
+![Figure 01](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-01.png)
 
 **Figure 1.** Two pictures of one physical world. Left: a density stored in space, transported by a flux across the boundary of every control volume. Right: amounts stored at vertices, transported by flows along oriented edges; the incidence matrix does the bookkeeping that the divergence theorem does on the left.
 
@@ -359,7 +359,7 @@ Thus a compatible discrete divergence is
 
 The minus sign follows from the declared negative-tail, positive-head convention. Geometry enters face measures, normals, volumes, and constitutive fluxes; incidence alone contains no distances or areas.
 
-![Figure 02](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-02.png)
+![Figure 02](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-02.png)
 
 **Figure 2.** The face-flux cancellation of continuum control volumes becomes the signed incidence assembly of a graph. One edge value is used at both endpoints.
 
@@ -399,7 +399,7 @@ with no boundary term, since interior edges have both endpoints resolved. The co
 
 ## 2.6. General transport networks and constitutive closures
 
-![Figure 03](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-03.png)
+![Figure 03](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-03.png)
 
 **Figure 3.** A general transport network. Vertices store amounts (tanks, thermal masses, compartments, populations); oriented edges carry flows evaluated once and applied with opposite signs at their endpoints. A source $`s_1`$ and a boundary port $`\varphi_\partial`$ are the only ways content enters or leaves, which is the entire content of Eq. (39).
 
@@ -536,7 +536,7 @@ For $`N=3`$ the operators are explicit,
 
 and for general $`N`$, $`\mathbf B`$ is bidiagonal and $`\mathbf L_N`$ is the second-difference matrix with free ends.
 
-![Figure 04](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-04.png)
+![Figure 04](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-04.png)
 
 **Figure 4.** One physical object, two representations. The shared face flux of neighboring control volumes becomes a single oriented edge flow; the cosine eigenfunctions of the bar become the Laplacian eigenvectors of the chain, sampled at the cell centers.
 
@@ -572,7 +572,7 @@ v_n(i)=\cos\frac{n\pi x_i}{L},\qquad
 
 for $`n=0,\dots,N-1`$: the continuum modes, sampled at the cell centers. For $`N=3`$ the rates are $`(a/h^2)\{0,1,3\}`$ with modes $`(1,1,1)^{\mathsf T}`$, $`(1,0,-1)^{\mathsf T}`$, $`(1,-2,1)^{\mathsf T}`$.
 
-![Figure 05](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-05.png)
+![Figure 05](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-05.png)
 
 **Figure 5.** Mode-level duality. The continuum eigenfunction $`\cos(\pi x/L)`$ sampled at the three cell centers (left) is exactly the first eigenvector of the chain Laplacian (right); the decay rates are the two sides of the discrete dispersion relation, Eq. (49).
 
@@ -719,7 +719,7 @@ a constant flux and a linear potential, determined up to an additive constant, a
 
 One feature appears only on the graph side: when the network contains cycles, the source-free stationary condition $`\mathbf B\boldsymbol{\varphi}=\boldsymbol0`$ does not force every edge flow to vanish, since a divergence-free circulating flow can persist under suitable constitutive laws; on a chain, as here, the steady flow is unique.
 
-![Figure 06](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-06.png)
+![Figure 06](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-06.png)
 
 **Figure 6.** The dual steady states. Injection and withdrawal that balance ($`\boldsymbol 1^{\mathsf T}\mathbf s=0`$) drive a uniform flow through the chain and a linear intensity profile determined up to a constant, exactly as a balanced Neumann problem drives a constant flux and a linear potential.
 
@@ -769,7 +769,7 @@ At $`t=0`$ this gives $`\dot T_1=-1.5`$ and $`\dot T_2=3`$; the unweighted sum $
 
 which separates the two statements cleanly: conservation is algebra (the incidence structure), dissipation is thermodynamics (the flow law).
 
-![Figure 07](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-07.png)
+![Figure 07](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-07.png)
 
 **Figure 7.** Heat exchange between unequal capacities. The amount is energy $`C_iT_i`$, the intensity is temperature; the capacity-weighted sum is the exact invariant, dual to $`\int\rho c_pT\,\mathrm{d}V`$ under insulated boundaries.
 
@@ -853,7 +853,7 @@ and the two structural properties of the finite element operator survive for eve
 
 for insulated boundaries. A trained network of this class cannot create or destroy energy and cannot drive heat up a temperature gradient, whatever the training data. A network that instead learns two independent directed messages per edge, the left panel of Figure 15, has neither guarantee.
 
-![Figure 08](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-08.png)
+![Figure 08](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-08.png)
 
 **Figure 8.** The finite element method as a message-passing layer. Left: a linear triangle, whose conductance matrix is the sum of three edge outer products with purely geometric weights. Right: the assembly loop seen as aggregation, in which one message per incident edge is summed at the vertex and divided by the vertex capacity. The architecture is the mesh; the weights are the element geometry.
 
@@ -906,7 +906,7 @@ for *any* element state whatever, learned or computed, correct or wrong. Linear 
 
 Learned mesh-based simulators are built on exactly this bipartite structure, with the encoder and decoder playing the part of gather and scatter and the learned block sitting where the constitutive law sits \[14\]. Seen from the finite element side there is no mystery in why they generalize across meshes: the architecture is mesh-independent because incidence assembly is mesh-independent, and the only object that has to be learned is a local material response.
 
-![Figure 09](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-09.png)
+![Figure 09](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-09.png)
 
 **Figure 9.** The element as a vertex of its own. Node states are gathered into an element strain by the shape function operator, the element applies the constitutive map, and the adjoint operator scatters nodal forces back. Because gather and scatter are adjoint, the resultant force of an element vanishes identically, so linear momentum is conserved whatever the constitutive block returns. Kernels that see only a pair of nodes cannot do this and are restricted to central force elasticity.
 
@@ -1005,13 +1005,13 @@ Three properties of this kernel are worth naming in network terms, because each 
 
 Crack problems make the graph reading almost literal. In the displacement discontinuity formulation the vertices are crack segments, each carrying the displacement jump $`\Delta\boldsymbol{u}_i`$ across it, and the kernels are derivatives of Eq. (83) \[16\]. A crack network is then a graph whose vertices are segments and whose edges are the all pairs elastic influences between them, so that shielding and amplification between neighboring cracks are message passing on a dense geometric graph, and the stress intensity factor at each segment is a readout of that vertex.
 
-![Figure 10](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-10.png)
+![Figure 10](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-10.png)
 
 **Figure 10.** The boundary element method as dense message passing. Every boundary vertex influences every other through the fundamental solution evaluated on their relative position, so the graph is complete and directed and the interior carries no vertices at all. The structural invariance is reciprocity of the single layer kernel and annihilation of the rigid modes, which replace the incidence assembly of the finite element graph.
 
 **Cost, hierarchy, and the multilevel network.** A complete graph on $`N`$ boundary vertices carries $`N^2`$ messages, which is the same scaling obstacle met by dense attention over a long sequence, and it is resolved in the same way. The fast multipole and hierarchical matrix accelerations \[17, 18\] build a cluster tree over the boundary vertices and replace distant all pairs messages by a three stage path: a multipole expansion pools the vertex states of a cluster into a compact cluster state, a translation operator passes one message between well separated clusters, and a local expansion unpools the result back onto the vertices of the receiving cluster, with the near field retained exactly. In network language this is pooling, coarse level message passing, and unpooling on a multilevel graph, with the retained expansion order playing the part of the channel width and controlling the compression error. Figure 11 shows the construction.
 
-![Figure 11](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-11.png)
+![Figure 11](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-11.png)
 
 **Figure 11.** Hierarchical acceleration as a multilevel graph network. Vertex states are pooled into cluster states by the multipole expansion, one message is exchanged between well separated clusters, and the result is unpooled onto the receiving vertices by the local expansion, the near field being kept exact. The expansion order sets the width of the coarse representation and therefore the compression error.
 
@@ -1071,7 +1071,7 @@ For $`X_i\to X_j`$, $`\boldsymbol\nu_e=-\boldsymbol e_i+\boldsymbol e_j`$ is an 
 
 This identity is algebraic; it does not require detailed balance or mass action. It underlies graph formulations of reaction networks \[5\]. The complexes are not independent physical population variables: $`\mathbf B_c\mathbf J`$ is an assembly intermediate, and $`\mathbf Z`$ maps complex changes to species changes.
 
-![Figure 12](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-12.png)
+![Figure 12](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-12.png)
 
 **Figure 12.** A binary species hyperedge becomes an ordinary edge between complexes, followed by a composition map. Here the species rows are $`X_i,X_j,X_k`$ with $`i\ne j`$.
 
@@ -1098,7 +1098,7 @@ A deterministic event-rate convention may take $`J_1=k_1c_1^2/2`$ and $`J_2=k_2c
 
 ## 4.3. Invariants, reservoirs, and the limits of topology
 
-![Figure 13](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-13.png)
+![Figure 13](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-13.png)
 
 **Figure 13.** Open and closed inventories. Boundary ports and sources are the only columns of the assembly that do not sum to zero; explicitly resolving the receiving reservoir restores the corresponding closed-system invariant.
 
@@ -1179,7 +1179,7 @@ the drift-diffusion (Fokker-Planck) description of size space \[20, 21\], dual t
 
 Coalescence reactions, which join two tracked clusters, are hyperedges rather than ordinary edges; they are handled exactly by the stoichiometric factorization $`\mathbf S=\mathbf Z\mathbf B_c`$ of Eq. (86), as in the worked coalescence example above.
 
-![Figure 14](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-14.png)
+![Figure 14](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-14.png)
 
 **Figure 14.** The size-space ladder of cluster dynamics (top) and its continuum limit (bottom). Absorption and emission are oriented edge flows on the half-infinite path graph of sizes; for large clusters the ladder coarse-grains to drift and diffusion of $`c(n,t)`$ along the size axis, while near the nucleation barrier the discreteness of the ladder is the physics.
 
@@ -1198,7 +1198,7 @@ There need be no paired removal at $`j`$, no physical units, and no invariant su
 
 Layer index $`\ell`$ is computational depth, not necessarily time. A physical evolution interpretation requires a declared time step, state, units, and consistent dynamics.
 
-![Figure 15](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-15.png)
+![Figure 15](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-15.png)
 
 **Figure 15.** Why generic message passing is not a conservation law. Left: two independently learned directed messages change the feature sum. Right: one shared edge flow, applied with opposite signs at its endpoints, conserves the sum for arbitrary learned values.
 
@@ -1338,7 +1338,7 @@ Spatially resolved cluster dynamics (SRCD) is a working hybrid of exactly this k
 
 with $`D_\tau`$ the transport coefficients of the mobile classes, $`\mathbf S`$ the stoichiometric operator of the reaction admissibility graph, and $`g_\tau`$ the cascade production rate (Figure 16). Discretizing the spatial coordinate by finite volumes turns Eq. (107) exactly into the composite assembly of Eq. (104): the hybrid is a statement about the representation, made before any discretization, and one graph afterwards. An SRCD model of irradiated zirconium realizes this structure concretely: a few mobile vacancy and interstitial species are transported through the specimen with anisotropic diffusivities (the continuum side, which resolves gradients near surfaces, grain boundaries, and sinks), while at every material point they react into roughly a dozen immobile families of prismatic and basal loops and three-dimensional vacancy clusters (the graph side, which carries nucleation, coalescence, and dissolution channels) \[10, 23\]. The defect-content weights of Section 4 annihilate the reaction columns while the spatial columns cancel internally, so the content balance of the whole specimen closes through boundary fluxes and cascade production alone, at any mesh resolution.
 
-![Figure 16](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-16.png)
+![Figure 16](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-16.png)
 
 **Figure 16.** Spatially resolved cluster dynamics as a hybrid representation. Mobile species move as continuum fields on the spatial mesh; at every material point they feed a reaction graph among cluster families in state space. One composite operator assembles both, and the shared weights are conserved at any resolution.
 
@@ -1346,7 +1346,7 @@ with $`D_\tau`$ the transport coefficients of the mobile classes, $`\mathbf S`$ 
 
 The hybrid is a natural integration layer for coupled physics, because each physics keeps its native representation and every coupling is a port: one shared flow between a continuum cell and a network vertex, conserved by construction (Figure 17). Four examples indicate the range. In the heat removal of fusion components, the solid is continuum conduction while the coolant is a graph of channels; the wall-to-coolant heat transfer is the port flux, and total enthalpy is conserved across the seam whatever correlation supplies the transfer coefficient. In the fracture of brittle media, elasticity remains a continuum while the crack system is a growing network whose segments are edges; crack advance is edge addition, and the release of elastic energy into surface energy and heat is tracked by weighted inventories rather than by remeshing. In dislocation-mediated plasticity, the dislocation system is a network of nodes and segments exchanging with continuum elastic and point-defect fields; climb is precisely a port between the dislocation network and the cluster-dynamics state space, so creep models couple the two graphs through the same algebra. In gas behavior, helium and hydrogen move as continuum fields while trapping, bubble nucleation, and release are reaction graphs at every point, with desorption experiments represented as open boundary ports. In each case, learned closures can replace mechanistic kernels on either side of the hybrid, with the conservation guarantees of Section 4 intact, since the learned quantities are edge flows and reaction rates, never direct state updates.
 
-![Figure 17](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/d9a33797eba1e76cd992d88b573718f4c564350d/media/docs/wiki/images/continuum-network-duality/fig-17.png)
+![Figure 17](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/49b429f01b8ac670efc33b651ec5113e1764b3a1/media/docs/wiki/images/continuum-network-duality/fig-17.png)
 
 **Figure 17.** A coupled-physics hybrid. The solid is a continuum conduction problem; the coolant is a graph flow network; each coupling is one shared port flow, so the coupled model conserves energy by construction, independently of the heat-transfer correlation used on the ports.
 
