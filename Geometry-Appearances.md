@@ -73,6 +73,6 @@ its old colors, the same `add_mesh` arguments).
 cylinder) under the studio image with tone mapping, in both shading modes, into
 `<projects>/visualization/appearance_library/results/`.
 
-![The appearance library, physically based](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/e04b86ecaefe950b7eeec0ea689a0bd4c4847649/media/docs/wiki/images/appearance_library_physically_based.png)
+![The appearance library, physically based](https://raw.githubusercontent.com/Ghoniem/AIMM4LIFE-Docs/1520b00ce8a7dfdea483d1d16a2c0f249c92d93f/media/docs/wiki/images/appearance_library_physically_based.png)
 
 Tests: `validation/tests/geometry/appearance/`.
